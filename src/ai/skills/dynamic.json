@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "dynamic",
+  "name": "Dynamic instrumentation",
+  "description": "Prepare and, with explicit execution approval, run project Frida instrumentation.",
+  "instructions": "Read source/manifest and existing scripts before saving concrete JavaScript. Java.perform needs no import. Ask missing names/inputs; never invent success. Bound waits/polling. Put dependent callbacks/triggers together: host send_intent follows script.load(), not Java callbacks. Saving never executes; run_dynamic_script applies exact-plan Ask/Auto consent, then unloads at its limit. Log observations.",
+  "tools": [
+    "read_dynamic",
+    "save_dynamic_script",
+    "run_dynamic_script",
+    "ask_user",
+    "update_plan"
+  ]
+}

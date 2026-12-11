@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "poc",
+  "name": "PoC authoring",
+  "description": "Create or continue reproducible PoCs, validate executable steps with execution consent and inspect actual results.",
+  "instructions": "Authoring executable cells is permitted; saving never executes. First call list_pocs and read matching notebooks; reuse IDs/current revisions, preserve unrelated steps and ask if ambiguous. Evidence-only snippets are not reproduction steps. Include setup, Python/Bash/ADB/Frida/HTTP steps and observable verification. Never invent URLs, inputs or success; ask missing details. HTTP source: METHOD https://host/path HTTP/1.1, headers, blank line, body. list_api_endpoints/read_api_request provide saved templates. Unless save-only, save steps then validate with run_poc_cell and current cell_hash; F1 applies Ask/Auto consent. Inspect real outputs (read_poc_output); compare baseline/probe responses, not just completion. Honor repair_allowed, declines, target limits and cancellation; no silent retry. Bash/Python share files; ADB is one argv; combine dependent Frida hooks/triggers. Read final cells, export_poc, report observed results and blockers.",
+  "tools": [
+    "list_pocs",
+    "read_poc",
+    "create_poc",
+    "select_poc",
+    "remove_poc",
+    "put_poc_cell",
+    "edit_poc",
+    "export_poc",
+    "read_poc_output",
+    "run_poc_cell",
+    "ask_user",
+    "update_plan",
+    "list_api_endpoints",
+    "read_api_request"
+  ]
+}

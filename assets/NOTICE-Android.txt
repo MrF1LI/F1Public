@@ -1,0 +1,12 @@
+Android permission reference derived from the Android Open Source Project.
+Copyright 2006, The Android Open Source Project (manifest).
+Copyright (C) 2006 The Android Open Source Project (English strings). Licensed under Apache License 2.0.
+See LICENSE-Android.txt. Modified: permission attributes and English resource
+strings extracted into android-permissions.json for offline lookup.
+
+Pinned reference: frameworks/base, tag android-16.0.0_r1 (API 36).
+https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r1/core/res/AndroidManifest.xml
+https://android.googlesource.com/platform/frameworks/base/+/refs/tags/android-16.0.0_r1/core/res/res/values/strings.xml
+
+This reference classifies protection levels, not runtime grant state. OEM and
+third-party permissions may differ or be absent. It is not an exposure verdict.

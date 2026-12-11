@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "poc-run",
+  "name": "PoC execution",
+  "description": "Run saved notebooks in order and verify real outputs.",
+  "instructions": "List/read the requested notebook or ask which one. Execute saved steps in order through run_poc_cell using current hashes; evidence cells do not run. F1 applies Ask/Auto consent. Inspect each result and page read_poc_output; HTTP responses require baseline/goal verification, not just transport success. On failure follow repair_allowed: if allowed, read source/latest revision, repair this notebook with put_poc_cell and rerun through the same policy; otherwise stop. Do not modify other notebooks or retry declines. Ask missing inputs; report actual results, never invented flags. Processes are separate; Frida hooks end at cell exit.",
+  "tools": [
+    "list_pocs",
+    "read_poc",
+    "read_poc_output",
+    "run_poc_cell",
+    "ask_user",
+    "update_plan",
+    "put_poc_cell",
+    "list_files",
+    "read_file",
+    "search_project",
+    "get_static_info",
+    "list_api_endpoints",
+    "read_api_request"
+  ]
+}

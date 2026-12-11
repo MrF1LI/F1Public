@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "ssl",
+      "name": "SSL pinning bypass",
+      "file": "ssl.js",
+      "helpers": [
+        "support/common.js"
+      ]
+    },
+    {
+      "id": "okhttp",
+      "name": "OkHttp pinning bypass",
+      "file": "okhttp.js",
+      "helpers": [
+        "support/common.js"
+      ]
+    },
+    {
+      "id": "frida",
+      "name": "Frida detection bypass",
+      "file": "frida.js",
+      "helpers": [
+        "support/common.js"
+      ]
+    },
+    {
+      "id": "root",
+      "name": "Root detection bypass",
+      "file": "root.js",
+      "helpers": [
+        "support/common.js"
+      ]
+    },
+    {
+      "id": "debug",
+      "name": "Anti-debugging bypass",
+      "file": "debug.js",
+      "helpers": [
+        "support/common.js"
+      ]
+    }
+  ]
+}

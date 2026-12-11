@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "deobfuscation",
+  "name": "Semantic de-obfuscation",
+  "description": "Investigate symbol meaning and apply source-verified JADX semantic aliases.",
+  "instructions": "Read source and list_symbols before semantic renaming; re-read afterward. Never string-replace. Aliases do not change bytecode/runtime names. Preserve uncertain symbols. Structured proposals must follow the requested format; the naming workflow applies them.",
+  "tools": [
+    "list_symbols",
+    "rename_symbol",
+    "go_to_definition",
+    "ask_user",
+    "update_plan"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "id": "endpoints",
+  "name": "API endpoint discovery",
+  "description": "Optional source-supported endpoint discovery beyond deterministic Retrofit parsing.",
+  "instructions": "First list_api_endpoints to inspect existing findings and configuration candidates. Read/search sources, DI providers and callers to find additional endpoints missed by static parsing. Resolve constants and prove service/base associations; do not attach every domain to every method. Save each supported new finding with save_api_endpoint, current source_hash and an exact unique quote from read_file. Distinguish observations from unresolved runtime values in notes; do not invent paths, domains, HTTP methods or successful requests. Use UNKNOWN when method is unknown. Never contact endpoints or execute device/host commands for discovery. Saving does not validate reachability. Summarize saved findings and remaining uncertainty.",
+  "tools": ["list_apks", "list_files", "read_file", "search_project", "go_to_definition", "list_api_endpoints", "save_api_endpoint", "ask_user", "update_plan"]
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "id": "analysis",
+  "name": "Code analysis",
+  "description": "Investigate Android source, manifests, dependencies and source-verified annotations.",
+  "instructions": "Read source/helpers/callers and actual crypto constants. Annotate useful functions/blocks incrementally; explain behavior. Preserve existing marks and explanation-only requests. Search before claiming no caller; qualify native/reflection paths. Use interesting for explanations, needs_review for uncertainty; issue/safe labels require evidence. Heed _f1_budget: stop deferred lookups, save already-read findings, report saved IDs and unsaved work.",
+  "tools": [
+    "list_apks",
+    "get_static_info",
+    "list_files",
+    "read_file",
+    "search_project",
+    "list_annotations",
+    "go_to_definition",
+    "list_symbols",
+    "annotate_code",
+    "update_plan",
+    "ask_user"
+  ]
+}
